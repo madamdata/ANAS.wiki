@@ -13,3 +13,5 @@ This is a place to post sounds made with ANAS / links to patch files.
 ["A Magic Mountain (Czesław Miłosz)" Reading and music by thumbthumb (Live ANAS + voice)](https://soundcloud.com/dj-thumbthumb/a-magic-mountain-czeslaw-milosz-excerpt-from-wall-of-text-3)
 
 ["Miniature Neurocosmos 1" by thumbthumb (ANAS samples) ](https://soundcloud.com/dj-thumbthumb/miniature-neurocosmos-1)
+
+["Sad Robot Redux" by thumbthumb (uncut ANAS recording)](https://soundcloud.com/dj-thumbthumb/sad-robot-redux)

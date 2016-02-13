@@ -2,6 +2,8 @@ Welcome to the ANAS wiki!
 
 This is a place to post sounds made with ANAS / links to patch files. 
 
+[A folder of sample ANAS presets.](https://www.dropbox.com/sh/v547z0gx4d9g5m9/AABIzkgxqS5Y24iywYqeXUb0a?dl=0)
+
 ["Penicillin" by Agargara (ANAS samples arranged in a sequencer)](https://soundcloud.com/agargara/penicillin) 
 
 ["Allto Morrows" by thumbthumb (ANAS samples + live instruments)](https://thumbthumb.bandcamp.com/track/allto-morrows)
